@@ -1,0 +1,48 @@
+{
+  "contactBoard": {
+    "id": 8791551092,
+    "columns": {
+      "email": {
+        "id": "email_mkvffhnq"
+      },
+      "contactType": {
+        "id": "dropdown_mkxtjqs2",
+        "labelIds": {
+          "person": 1
+        }
+      }
+    }
+  },
+  "meetingBoard": {
+    "id": 9959053082,
+    "columns": {
+      "status": {
+        "id": "status",
+        "index": {
+          "upcoming": 0,
+          "complete": 1
+        }
+      },
+      "date": {
+        "id": "date4"
+      },
+      "meetingLink": {
+        "id": "link_mkw44c19"
+      },
+      "duration": {
+        "id": "numeric_mkxpzs85"
+      },
+      "attendees": {
+        "id": "board_relation_mkxvdj80"
+      }
+    },
+    "sub_columns": {
+      "assigned": {
+        "id": "board_relation_mkxwtp01"
+      },
+      "videoPlayback": {
+        "id": "link_mkxwk7kp"
+      }
+    }
+  }
+}
